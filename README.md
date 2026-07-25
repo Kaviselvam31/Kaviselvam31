@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm KaviSelvam
 
-<!--
-**Kaviselvam31/Kaviselvam31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Development Engineer | Java Backend Developer | Spring Boot Enthusiast
 
-Here are some ideas to get you started:
+🎓 Final Year B.E. Electronics and Communication Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about Java, Spring Boot, REST APIs, MySQL, Git, and Data Structures & Algorithms.
+
+🚀 Currently building **StoreFlow**, a Retail Store Management System using Spring Boot and MySQL.
+
+---
+
+## 🌱 Currently Learning
+
+- Spring Boot
+- REST API Development
+- MySQL
+- Git & GitHub
+- Data Structures and Algorithms
+- System Design Basics
+
+---
+
+## 🎯 2026 Goals
+
+✔ Crack a Product-Based Company
+
+✔ Solve 300+ DSA Problems
+
+✔ Build 5 Industry-Level Projects
+
+✔ Master Spring Boot
+
+✔ Improve Communication Skills
+
+---
+
+## 📫 Contact Me
+
+📧 Email: YOUR_EMAIL
+
+💼 LinkedIn: YOUR_LINKEDIN
+
+🌐 Portfolio: Coming Soon
