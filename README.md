@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Kavi Selvam</h1>
+<h1 align="center">Hi 👋, I'm KaviSelvam</h1>
 <h3 align="center">Aspiring Software Development Engineer | Java Backend Developer | Spring Boot Enthusiast</h3>
 
 <p align="center">
@@ -56,7 +56,6 @@
 - Data Structures & Algorithms
 - Backend Development
 - Clean Code
-- System Design Basics
 
 ---
 
