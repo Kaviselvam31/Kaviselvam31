@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm KaviSelvam</h1>
-<h3 align="center">Aspiring Software Development Engineer | Java Backend Developer | Spring Boot Enthusiast</h3>
+<h3 align="center">Aspiring Software Development Engineer | Java Backend Developer </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Aspiring+Software+Development+Engineer;Java+Backend+Developer;Spring+Boot+Learner;DSA+Enthusiast;Building+Industry+Level+Projects" />
@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-🎓 Final Year B.E. Electronics and Communication Engineering Student
+🎓 Final Year B.E. Electronics and Communicatio Engineering Student
 
 💻 Passionate about Java Backend Development, Spring Boot, REST APIs, MySQL, Git, and Data Structures & Algorithms.
 
