@@ -17,7 +17,7 @@
 
 🌱 Continuously learning new technologies to become an industry-ready Software Engineer.
 
-🎯 Goal: Crack a Product-Based Company and become a Software Development Engineer.
+🎯 Goal: To become a Software Development Engineer.
 
 ---
 
